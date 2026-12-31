@@ -366,7 +366,33 @@
   }
 
   .products-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .product-body {
+    padding: 14px 10px;
+  }
+
+  .product-name {
+    font-size: 0.9rem;
+  }
+
+  .product-price {
+    font-size: 0.9rem;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .product-action .btn-main,
+  .product-action .qty-control {
+    max-width: none;
+  }
+
+  .btn-main,
+  .btn-outline-dark {
+    padding: 12px 10px;
+    font-size: 0.74rem;
   }
 
   .promo-banner {

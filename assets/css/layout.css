@@ -357,6 +357,12 @@
   font-size: 0.86rem;
 }
 
+.footer-credit {
+  margin-top: 8px;
+  color: #ffffff;
+  font-size: 0.82rem;
+}
+
 @media (max-width: 1199px) {
   .nav-search {
     min-width: 170px;
