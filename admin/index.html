@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,nofollow">
+  <title>ELSHVStore Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div id="adminToastContainer" class="admin-toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <section class="admin-login-view" id="loginView">
+    <div class="admin-login-card">
+      <div class="admin-login-brand">
+        <span class="admin-brand-main">ELSHV</span><span class="admin-brand-store">Store</span>
+      </div>
+      <p class="admin-login-kicker">Espace administration</p>
+      <h1 class="admin-login-title">Connexion</h1>
+      <p class="admin-login-text">Connectez-vous pour gérer la boutique.</p>
+
+      <form id="loginForm" class="admin-form" novalidate>
+        <div class="admin-field">
+          <label class="admin-label" for="loginEmail">E-mail</label>
+          <input class="admin-input" type="email" id="loginEmail" name="email" autocomplete="email" required>
+        </div>
+        <div class="admin-field">
+          <label class="admin-label" for="loginPassword">Mot de passe</label>
+          <input class="admin-input" type="password" id="loginPassword" name="password" autocomplete="current-password" required>
+        </div>
+        <p class="admin-form-message" id="loginMessage" role="alert" aria-live="polite"></p>
+        <button class="admin-btn admin-btn-primary admin-btn-block" type="submit" id="loginSubmitBtn">
+          <i class="fa-solid fa-lock" aria-hidden="true"></i>
+          <span>Se connecter</span>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <div class="admin-shell" id="adminShell" hidden>
+    <aside class="admin-sidebar" id="adminSidebar">
+      <div class="admin-sidebar-head">
+        <a class="admin-sidebar-brand" href="./index.html" aria-label="ELSHVStore admin">
+          <span class="admin-brand-main">ELSHV</span><span class="admin-brand-store">Store</span>
+        </a>
+        <button class="admin-sidebar-close" type="button" id="sidebarCloseBtn" aria-label="Fermer le menu">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <nav class="admin-nav" aria-label="Navigation admin">
+        <button class="admin-nav-link is-active" type="button" data-section="dashboard">
+          <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
+          <span>Tableau de bord</span>
+        </button>
+        <button class="admin-nav-link" type="button" data-section="products">
+          <i class="fa-solid fa-shirt" aria-hidden="true"></i>
+          <span>Produits</span>
+        </button>
+        <button class="admin-nav-link" type="button" data-section="categories">
+          <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+          <span>Catégories</span>
+        </button>
+        <button class="admin-nav-link" type="button" data-section="stock">
+          <i class="fa-solid fa-boxes-stacked" aria-hidden="true"></i>
+          <span>Stock</span>
+        </button>
+        <button class="admin-nav-link" type="button" data-section="orders">
+          <i class="fa-solid fa-receipt" aria-hidden="true"></i>
+          <span>Commandes</span>
+        </button>
+        <button class="admin-nav-link" type="button" data-section="customers">
+          <i class="fa-solid fa-users" aria-hidden="true"></i>
+          <span>Clients</span>
+        </button>
+        <button class="admin-nav-link" type="button" data-section="settings">
+          <i class="fa-solid fa-gear" aria-hidden="true"></i>
+          <span>Paramètres</span>
+        </button>
+      </nav>
+
+      <div class="admin-sidebar-foot">
+        <div class="admin-user-box">
+          <p class="admin-user-label">Connecté</p>
+          <p class="admin-user-email" id="adminUserEmail"></p>
+        </div>
+        <button class="admin-btn admin-btn-ghost admin-btn-block" type="button" id="logoutBtn">
+          <i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i>
+          <span>Déconnexion</span>
+        </button>
+      </div>
+    </aside>
+
+    <div class="admin-sidebar-overlay" id="sidebarOverlay"></div>
+
+    <div class="admin-main-wrap">
+      <header class="admin-topbar">
+        <button class="admin-burger" type="button" id="sidebarOpenBtn" aria-label="Ouvrir le menu" aria-expanded="false">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+        <div class="admin-topbar-title-wrap">
+          <p class="admin-topbar-kicker">ELSHVStore</p>
+          <h2 class="admin-topbar-title" id="adminSectionTitle">Tableau de bord</h2>
+        </div>
+        <a class="admin-topbar-link" href="../index.html" target="_blank" rel="noopener noreferrer">
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+          <span>Voir la boutique</span>
+        </a>
+      </header>
+
+      <main class="admin-content">
+        <section class="admin-section is-active" id="section-dashboard" data-section-panel="dashboard">
+          <div class="admin-placeholder">
+            <div class="admin-placeholder-icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
+            <h3>Tableau de bord</h3>
+            <p>Cette section sera construite à l’étape suivante.</p>
+          </div>
+        </section>
+
+        <section class="admin-section" id="section-products" data-section-panel="products">
+          <div class="admin-panel">
+            <div class="admin-panel-head">
+              <div>
+                <p class="admin-panel-kicker">Catalogue</p>
+                <h3 class="admin-panel-title">Produits</h3>
+              </div>
+              <button class="admin-btn admin-btn-primary" type="button" id="newProductBtn">
+                <i class="fa-solid fa-plus" aria-hidden="true"></i>
+                <span>Ajouter</span>
+              </button>
+            </div>
+
+            <div class="admin-table-wrap">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Produit</th>
+                    <th>Catégorie</th>
+                    <th>Prix</th>
+                    <th>Stock</th>
+                    <th>Statut</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="productsTableBody">
+                  <tr><td colspan="6" class="admin-empty-cell">Chargement...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="admin-panel" id="productFormPanel">
+            <div class="admin-panel-head">
+              <div>
+                <p class="admin-panel-kicker">Fiche produit</p>
+                <h3 class="admin-panel-title" id="productFormTitle">Ajouter un produit</h3>
+              </div>
+            </div>
+
+            <form id="productForm" class="admin-form-grid">
+              <input type="hidden" id="productId" name="id">
+              <div class="admin-field">
+                <label class="admin-label" for="productName">Nom</label>
+                <input class="admin-input" id="productName" name="name" required>
+              </div>
+              <div class="admin-field">
+                <label class="admin-label" for="productCategory">Catégorie</label>
+                <select class="admin-input" id="productCategory" name="category_id" required></select>
+              </div>
+              <div class="admin-field">
+                <label class="admin-label" for="productPrice">Prix (FCFA)</label>
+                <input class="admin-input" id="productPrice" name="price" type="number" min="0" required>
+              </div>
+              <div class="admin-field">
+                <label class="admin-label" for="productPromoPrice">Prix promo (FCFA)</label>
+                <input class="admin-input" id="productPromoPrice" name="promo_price" type="number" min="0" placeholder="Optionnel">
+              </div>
+              <div class="admin-field admin-field-full">
+                <label class="admin-label" for="productDescription">Description</label>
+                <textarea class="admin-input admin-textarea" id="productDescription" name="description" rows="3"></textarea>
+              </div>
+              <div class="admin-field">
+                <label class="admin-label" for="productSizes">Tailles (séparées par des virgules)</label>
+                <input class="admin-input" id="productSizes" name="sizes" placeholder="S, M, L, XL">
+              </div>
+              <div class="admin-field">
+                <label class="admin-label" for="productColors">Couleurs (séparées par des virgules)</label>
+                <input class="admin-input" id="productColors" name="colors" placeholder="Noir, Blanc">
+              </div>
+              <div class="admin-field">
+                <label class="admin-label" for="productStock">Stock par variante</label>
+                <input class="admin-input" id="productStock" name="stock" type="number" min="0" value="10">
+              </div>
+              <div class="admin-field">
+                <label class="admin-label" for="productImages">Images (plusieurs possibles)</label>
+                <input class="admin-input" id="productImages" name="images" type="file" accept="image/png,image/jpeg,image/webp,image/gif" multiple>
+              </div>
+              <div class="admin-field admin-checks">
+                <label class="admin-check"><input type="checkbox" id="productActive" name="is_active" checked> <span>Produit actif</span></label>
+                <label class="admin-check"><input type="checkbox" id="productNew" name="is_new"> <span>Nouveauté</span></label>
+              </div>
+              <div class="admin-field admin-field-full">
+                <p class="admin-label">Images actuelles</p>
+                <div class="admin-image-list" id="productImagesPreview"></div>
+              </div>
+              <div class="admin-field admin-field-full admin-form-actions">
+                <button class="admin-btn admin-btn-primary" type="submit" id="saveProductBtn">Enregistrer le produit</button>
+                <button class="admin-btn admin-btn-light" type="button" id="resetProductBtn">Annuler</button>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <section class="admin-section" id="section-categories" data-section-panel="categories">
+          <div class="admin-panel">
+            <div class="admin-panel-head">
+              <div>
+                <p class="admin-panel-kicker">Catalogue</p>
+                <h3 class="admin-panel-title">Catégories</h3>
+              </div>
+            </div>
+
+            <form id="categoryForm" class="admin-form-grid admin-form-grid-4">
+              <input type="hidden" id="categoryId">
+              <div class="admin-field">
+                <label class="admin-label" for="categoryName">Nom</label>
+                <input class="admin-input" id="categoryName" required>
+              </div>
+              <div class="admin-field">
+                <label class="admin-label" for="categoryIcon">Icône Font Awesome</label>
+                <input class="admin-input" id="categoryIcon" placeholder="fa-shirt">
+              </div>
+              <div class="admin-field">
+                <label class="admin-label" for="categoryOrder">Ordre</label>
+                <input class="admin-input" id="categoryOrder" type="number" min="0" value="0">
+              </div>
+              <div class="admin-field admin-field-end">
+                <button class="admin-btn admin-btn-primary admin-btn-block" type="submit" id="saveCategoryBtn">Enregistrer</button>
+              </div>
+            </form>
+
+            <div class="admin-table-wrap">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Nom</th>
+                    <th>Icône</th>
+                    <th>Ordre</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="categoriesTableBody">
+                  <tr><td colspan="4" class="admin-empty-cell">Chargement...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <section class="admin-section" id="section-stock" data-section-panel="stock">
+          <div class="admin-panel">
+            <div class="admin-panel-head">
+              <div>
+                <p class="admin-panel-kicker">Inventaire</p>
+                <h3 class="admin-panel-title">Stock par variante</h3>
+              </div>
+            </div>
+
+            <div class="admin-table-wrap">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Produit</th>
+                    <th>Taille</th>
+                    <th>Couleur</th>
+                    <th>Stock</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody id="stockTableBody">
+                  <tr><td colspan="5" class="admin-empty-cell">Chargement...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <section class="admin-section" id="section-orders" data-section-panel="orders">
+          <div class="admin-panel">
+            <div class="admin-panel-head">
+              <div>
+                <p class="admin-panel-kicker">Ventes</p>
+                <h3 class="admin-panel-title">Commandes</h3>
+              </div>
+              <div class="admin-search-wrap">
+                <input class="admin-input" id="ordersSearch" type="search" placeholder="Rechercher (numéro, nom, téléphone)">
+              </div>
+            </div>
+
+            <div class="admin-table-wrap">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Numéro</th>
+                    <th>Client</th>
+                    <th>Téléphone</th>
+                    <th>Total</th>
+                    <th>Statut</th>
+                    <th>Date</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody id="ordersTableBody">
+                  <tr><td colspan="7" class="admin-empty-cell">Chargement...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="admin-panel" id="orderDetailPanel">
+            <div class="admin-panel-head">
+              <div>
+                <p class="admin-panel-kicker">Détail</p>
+                <h3 class="admin-panel-title" id="orderDetailTitle">Sélectionnez une commande</h3>
+              </div>
+              <a class="admin-btn admin-btn-light" id="orderWhatsAppLink" href="#" target="_blank" rel="noopener noreferrer" style="display:none;">
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                <span>Contacter</span>
+              </a>
+            </div>
+            <div id="orderDetailContent">
+              <p class="admin-empty-inline">Aucune commande sélectionnée.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="admin-section" id="section-customers" data-section-panel="customers">
+          <div class="admin-placeholder">
+            <div class="admin-placeholder-icon"><i class="fa-solid fa-users" aria-hidden="true"></i></div>
+            <h3>Clients</h3>
+            <p>Cette section sera construite à l’étape tableau de bord.</p>
+          </div>
+        </section>
+
+        <section class="admin-section" id="section-settings" data-section-panel="settings">
+          <div class="admin-placeholder">
+            <div class="admin-placeholder-icon"><i class="fa-solid fa-gear" aria-hidden="true"></i></div>
+            <h3>Paramètres</h3>
+            <p>Cette section sera construite à l’étape tableau de bord.</p>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script type="module" src="admin.js"></script>
+</body>
+</html>

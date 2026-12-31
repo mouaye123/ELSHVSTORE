@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Découvrez la boutique ELSHVStore : vêtements, chaussures et accessoires en Côte d'Ivoire.">
+  <title>Boutique | ELSHVStore</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container-site header-inner">
+      <div class="header-left">
+        <a class="brand" href="index.html" aria-label="ELSHVStore accueil">
+          <span class="brand-main">ELSHV</span><span class="brand-store">Store</span>
+        </a>
+      </div>
+
+      <form class="header-search" data-search-form role="search" action="boutique.html" method="get">
+        <label class="sr-only" for="header-search">Rechercher un produit</label>
+        <input id="header-search" type="search" name="q" placeholder="Rechercher un produit" autocomplete="off">
+        <button type="submit" aria-label="Lancer la recherche">
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        </button>
+      </form>
+
+      <nav class="main-nav" data-main-nav id="main-nav" aria-label="Navigation principale">
+        <div class="mobile-panel-head mobile-only">
+          <p class="mobile-panel-title">Menu</p>
+        </div>
+
+        <ul class="nav-links">
+          <li><a href="index.html" data-nav-close><i class="fa-solid fa-house" aria-hidden="true"></i> Accueil</a></li>
+          <li><a href="boutique.html?categorie=homme" data-nav-close><i class="fa-solid fa-person" aria-hidden="true"></i> Homme</a></li>
+          <li><a href="boutique.html?categorie=femme" data-nav-close><i class="fa-solid fa-person-dress" aria-hidden="true"></i> Femme</a></li>
+          <li><a href="boutique.html?categorie=enfants" data-nav-close><i class="fa-solid fa-child" aria-hidden="true"></i> Enfants</a></li>
+          <li><a href="boutique.html?categorie=accessoires" data-nav-close><i class="fa-solid fa-glasses" aria-hidden="true"></i> Accessoires</a></li>
+          <li><a href="boutique.html?categorie=chaussures" data-nav-close><i class="fa-solid fa-shoe-prints" aria-hidden="true"></i> Chaussures</a></li>
+        </ul>
+
+        <div class="nav-utilities">
+          <a class="nav-utility-link" href="boutique.html?vue=favoris" data-nav-close aria-label="Voir les favoris">
+            <i class="fa-solid fa-heart" aria-hidden="true"></i>
+            <span class="mobile-only">Favoris</span>
+            <span class="badge-count" data-fav-count data-count="0">0</span>
+          </a>
+          <a class="nav-utility-link" href="contact.html" data-nav-close aria-label="Contact">
+            <i class="fa-solid fa-phone" aria-hidden="true"></i>
+            <span class="mobile-only">Contact</span>
+          </a>
+        </div>
+      </nav>
+
+      <div class="header-right">
+        <a class="icon-btn mobile-cart" href="panier.html" aria-label="Voir le panier">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+          <span class="badge-count" data-cart-count data-count="0">0</span>
+        </a>
+        <a class="icon-btn desktop-only" href="panier.html" aria-label="Voir le panier">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+          <span class="badge-count" data-cart-count data-count="0">0</span>
+        </a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-overlay" data-nav-overlay></div>
+
+  <main id="contenu">
+    <section class="page-hero">
+      <div class="container-site page-hero-inner">
+        <p class="section-kicker"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> Boutique</p>
+        <h1 class="page-title" id="shopTitle">Tous les produits</h1>
+        <p class="page-subtitle" id="shopSubtitle">Explorez la collection ELSHVStore.</p>
+      </div>
+    </section>
+
+    <section class="section-space">
+      <div class="container-site">
+        <div class="shop-toolbar">
+          <p class="shop-count" id="shopCount">0 produit</p>
+          <div class="shop-sort">
+            <label class="form-label" for="sortProducts">Trier par</label>
+            <select class="form-control-site" id="sortProducts">
+              <option value="newest">Nouveautés</option>
+              <option value="price-asc">Prix croissant</option>
+              <option value="price-desc">Prix décroissant</option>
+              <option value="name">Nom</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="products-grid" id="shopGrid">
+          <div class="empty-state">
+            <div class="empty-state-icon"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></div>
+            <h3>Chargement des produits</h3>
+            <p>La boutique se charge.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-site">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="ELSHVStore accueil">
+            <span class="brand-main">ELSHV</span><span class="brand-store">Store</span>
+          </a>
+          <p class="footer-text">ELSHVStore, la boutique mode urbaine en Côte d'Ivoire. Des pièces fortes pour affirmer ton style.</p>
+          <div class="social-links" aria-label="Réseaux sociaux">
+            <a href="https://wa.me/225584210666" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer-title">Liens rapides</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="boutique.html">Boutique</a></li>
+            <li><a href="panier.html">Panier</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">Catégories</h3>
+          <ul class="footer-links">
+            <li><a href="boutique.html?categorie=homme">Homme</a></li>
+            <li><a href="boutique.html?categorie=femme">Femme</a></li>
+            <li><a href="boutique.html?categorie=enfants">Enfants</a></li>
+            <li><a href="boutique.html?categorie=accessoires">Accessoires</a></li>
+            <li><a href="boutique.html?categorie=chaussures">Chaussures</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">Contact</h3>
+          <ul class="footer-contact">
+            <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+225584210666">Appeler</a></li>
+            <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:contact@elshvstore.ci">contact@elshvstore.ci</a></li>
+            <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Abidjan, Côte d'Ivoire</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 ELSHVStore. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal fade modal-brand" id="sizeModal" tabindex="-1" aria-labelledby="sizeModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-6" id="sizeModalLabel">Choisir une taille</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+        </div>
+        <div class="modal-body">
+          <p class="modal-product-name" id="sizeModalProduct"></p>
+          <div class="size-options" id="sizeModalOptions"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="assets/js/shop.js"></script>
+</body>
+</html>

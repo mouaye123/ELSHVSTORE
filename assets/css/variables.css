@@ -1,0 +1,25 @@
+:root {
+  --black: #000000;
+  --red: #D10A11;
+  --white: #FFFFFF;
+  --gray: #F4F4F4;
+
+  --text: #111111;
+  --text-muted: #5f5f5f;
+  --border: #e2e2e2;
+
+  --font-main: 'Montserrat', sans-serif;
+
+  --radius: 4px;
+  --radius-sm: 2px;
+  --transition: 0.25s ease;
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  --container-max: 1320px;
+  --header-height: 78px;
+}
+
+@media (max-width: 991px) {
+  :root {
+    --header-height: 74px;
+  }
+}

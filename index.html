@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ELSHVStore, boutique en ligne de vêtements en Côte d'Ivoire. Découvrez les nouveautés mode pour homme, femme et enfant.">
+  <title>ELSHVStore | Mode urbaine en Côte d'Ivoire</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container-site header-inner">
+      <div class="header-left">
+        <a class="brand" href="index.html" aria-label="ELSHVStore accueil">
+          <span class="brand-main">ELSHV</span><span class="brand-store">Store</span>
+        </a>
+      </div>
+
+      <form class="header-search" data-search-form role="search" action="boutique.html" method="get">
+        <label class="sr-only" for="header-search">Rechercher un produit</label>
+        <input id="header-search" type="search" name="q" placeholder="Rechercher un produit" autocomplete="off">
+        <button type="submit" aria-label="Lancer la recherche">
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        </button>
+      </form>
+
+      <nav class="main-nav" data-main-nav id="main-nav" aria-label="Navigation principale">
+        <div class="mobile-panel-head mobile-only">
+          <p class="mobile-panel-title">Menu</p>
+        </div>
+
+        <ul class="nav-links">
+          <li><a class="is-active" href="index.html" data-nav-close><i class="fa-solid fa-house" aria-hidden="true"></i> Accueil</a></li>
+          <li><a href="boutique.html?categorie=homme" data-nav-close><i class="fa-solid fa-person" aria-hidden="true"></i> Homme</a></li>
+          <li><a href="boutique.html?categorie=femme" data-nav-close><i class="fa-solid fa-person-dress" aria-hidden="true"></i> Femme</a></li>
+          <li><a href="boutique.html?categorie=enfants" data-nav-close><i class="fa-solid fa-child" aria-hidden="true"></i> Enfants</a></li>
+          <li><a href="boutique.html?categorie=accessoires" data-nav-close><i class="fa-solid fa-glasses" aria-hidden="true"></i> Accessoires</a></li>
+          <li><a href="boutique.html?categorie=chaussures" data-nav-close><i class="fa-solid fa-shoe-prints" aria-hidden="true"></i> Chaussures</a></li>
+        </ul>
+
+        <div class="nav-utilities">
+          <a class="nav-utility-link" href="boutique.html?vue=favoris" data-nav-close aria-label="Voir les favoris">
+            <i class="fa-solid fa-heart" aria-hidden="true"></i>
+            <span class="mobile-only">Favoris</span>
+            <span class="badge-count" data-fav-count data-count="0">0</span>
+          </a>
+
+          <a class="nav-utility-link" href="contact.html" data-nav-close aria-label="Contact">
+            <i class="fa-solid fa-phone" aria-hidden="true"></i>
+            <span class="mobile-only">Contact</span>
+          </a>
+        </div>
+      </nav>
+
+      <div class="header-right">
+        <a class="icon-btn mobile-cart" href="panier.html" aria-label="Voir le panier">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+          <span class="badge-count" data-cart-count data-count="0">0</span>
+        </a>
+
+        <a class="icon-btn desktop-only" href="panier.html" aria-label="Voir le panier">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+          <span class="badge-count" data-cart-count data-count="0">0</span>
+        </a>
+
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-overlay" data-nav-overlay></div>
+
+  <main id="contenu">
+    <section class="hero-slider" aria-label="Collections mises en avant">
+      <div class="swiper" data-hero-swiper>
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="hero-slide">
+              <img class="hero-slide-bg" src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=1600&q=80" alt="Deux personnes portant des tenues urbaines modernes" fetchpriority="high">
+              <div class="hero-slide-overlay"></div>
+              <div class="hero-slide-content">
+                <p class="hero-kicker">ELSHVStore</p>
+                <h1 class="hero-title">Le style <span class="accent">urbain</span> qui s'affirme</h1>
+                <p class="hero-text">Des pièces fortes pour homme, femme et enfant. Une sélection pensée pour la rue, avec caractère.</p>
+                <div class="hero-actions">
+                  <a class="btn-main" href="boutique.html">Voir la collection</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="hero-slide">
+              <img class="hero-slide-bg" src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&q=80" alt="Femme en tenue mode dans un décor urbain" loading="lazy">
+              <div class="hero-slide-overlay"></div>
+              <div class="hero-slide-content">
+                <p class="hero-kicker">Nouvelle sélection</p>
+                <h2 class="hero-title">Affirme ton <span class="accent">look</span></h2>
+                <p class="hero-text">Des silhouettes nettes, des essentiels et des pièces qui marquent les esprits.</p>
+                <div class="hero-actions">
+                  <a class="btn-main" href="boutique.html?filtre=nouveautes">Voir la collection</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="hero-slide">
+              <img class="hero-slide-bg" src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1600&q=80" alt="Look mode urbain avec veste et accessoires" loading="lazy">
+              <div class="hero-slide-overlay"></div>
+              <div class="hero-slide-content">
+                <p class="hero-kicker">Homme &amp; Femme</p>
+                <h2 class="hero-title">Chaque détail <span class="accent">compte</span></h2>
+                <p class="hero-text">Vêtements, chaussures et accessoires pour construire un style qui te ressemble.</p>
+                <div class="hero-actions">
+                  <a class="btn-main" href="boutique.html">Voir la collection</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev" aria-label="Slide précédent"></div>
+        <div class="swiper-button-next" aria-label="Slide suivant"></div>
+      </div>
+    </section>
+
+    <section class="section-space" aria-labelledby="titre-categories">
+      <div class="container-site">
+        <div class="section-head">
+          <p class="section-kicker"><i class="fa-solid fa-star" aria-hidden="true"></i> Catégories</p>
+          <h2 class="section-title" id="titre-categories">Trouve ton style</h2>
+          <p class="section-subtitle">Explore les univers ELSHVStore et compose ta tenue.</p>
+        </div>
+
+        <div class="category-grid">
+          <a class="category-tile" href="boutique.html?categorie=homme">
+            <img src="https://images.unsplash.com/photo-1507680434567-5739c80be1ac?auto=format&fit=crop&w=900&q=80" alt="Collection homme" loading="lazy">
+            <div class="category-tile-overlay"></div>
+            <div class="category-tile-content">
+              <div class="category-tile-icon"><i class="fa-solid fa-person" aria-hidden="true"></i></div>
+              <h3 class="category-tile-name">Homme</h3>
+              <p class="category-tile-cta">Découvrir <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></p>
+            </div>
+          </a>
+
+          <a class="category-tile" href="boutique.html?categorie=femme">
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80" alt="Collection femme" loading="lazy">
+            <div class="category-tile-overlay"></div>
+            <div class="category-tile-content">
+              <div class="category-tile-icon"><i class="fa-solid fa-person-dress" aria-hidden="true"></i></div>
+              <h3 class="category-tile-name">Femme</h3>
+              <p class="category-tile-cta">Découvrir <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></p>
+            </div>
+          </a>
+
+          <a class="category-tile" href="boutique.html?categorie=enfants">
+            <img src="https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?auto=format&fit=crop&w=900&q=80" alt="Collection enfants" loading="lazy">
+            <div class="category-tile-overlay"></div>
+            <div class="category-tile-content">
+              <div class="category-tile-icon"><i class="fa-solid fa-child" aria-hidden="true"></i></div>
+              <h3 class="category-tile-name">Enfants</h3>
+              <p class="category-tile-cta">Découvrir <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></p>
+            </div>
+          </a>
+
+          <a class="category-tile" href="boutique.html?categorie=accessoires">
+            <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80" alt="Collection accessoires" loading="lazy">
+            <div class="category-tile-overlay"></div>
+            <div class="category-tile-content">
+              <div class="category-tile-icon"><i class="fa-solid fa-glasses" aria-hidden="true"></i></div>
+              <h3 class="category-tile-name">Accessoires</h3>
+              <p class="category-tile-cta">Découvrir <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></p>
+            </div>
+          </a>
+
+          <a class="category-tile" href="boutique.html?categorie=chaussures">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80" alt="Collection chaussures" loading="lazy">
+            <div class="category-tile-overlay"></div>
+            <div class="category-tile-content">
+              <div class="category-tile-icon"><i class="fa-solid fa-shoe-prints" aria-hidden="true"></i></div>
+              <h3 class="category-tile-name">Chaussures</h3>
+              <p class="category-tile-cta">Découvrir <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space section-gray" aria-labelledby="titre-nouveautes">
+      <div class="container-site">
+        <div class="section-head">
+          <p class="section-kicker"><i class="fa-solid fa-star" aria-hidden="true"></i> Nouveautés</p>
+          <h2 class="section-title" id="titre-nouveautes">Les dernières pièces</h2>
+          <p class="section-subtitle">Les nouveautés du moment, prêtes à rejoindre ta garde-robe.</p>
+        </div>
+
+        <div class="products-grid" data-new-arrivals>
+          <div class="empty-state">
+            <div class="empty-state-icon"><i class="fa-solid fa-star" aria-hidden="true"></i></div>
+            <h3>Chargement des produits</h3>
+            <p>Les nouveautés s'affichent dans un instant.</p>
+          </div>
+        </div>
+
+        <div class="section-cta">
+          <a class="btn-outline-dark" href="boutique.html?filtre=nouveautes">Voir toutes les nouveautés</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo-banner" aria-labelledby="titre-promo">
+      <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=1600&q=80" alt="Sélection de vêtements sur portant" loading="lazy">
+      <div class="promo-banner-content">
+        <p class="section-kicker"><i class="fa-solid fa-tags" aria-hidden="true"></i> Offre du moment</p>
+        <h2 class="promo-banner-title" id="titre-promo">Le style fort, au bon prix</h2>
+        <p class="promo-banner-text">Profite de la sélection en promotion et mets la main sur des pièces qui font la différence.</p>
+        <a class="btn-main" href="boutique.html?filtre=promotions">Voir les promotions</a>
+      </div>
+    </section>
+
+    <section class="section-space" aria-labelledby="titre-best-sellers">
+      <div class="container-site">
+        <div class="section-head">
+          <p class="section-kicker"><i class="fa-solid fa-fire" aria-hidden="true"></i> Meilleures ventes</p>
+          <h2 class="section-title" id="titre-best-sellers">Les plus demandés</h2>
+          <p class="section-subtitle">Les pièces les plus choisies par la communauté ELSHVStore.</p>
+        </div>
+
+        <div class="products-grid" data-best-sellers>
+          <div class="empty-state">
+            <div class="empty-state-icon"><i class="fa-solid fa-fire" aria-hidden="true"></i></div>
+            <h3>Chargement des produits</h3>
+            <p>Les meilleures ventes s'affichent dans un instant.</p>
+          </div>
+        </div>
+
+        <div class="section-cta">
+          <a class="btn-outline-dark" href="boutique.html">Voir toute la boutique</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space section-gray" aria-labelledby="titre-atouts">
+      <div class="container-site">
+        <div class="section-head">
+          <p class="section-kicker"><i class="fa-solid fa-star" aria-hidden="true"></i> Nos atouts</p>
+          <h2 class="section-title" id="titre-atouts">Une expérience simple</h2>
+        </div>
+
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <div class="benefit-icon">
+              <i class="fa-solid fa-truck-fast" aria-hidden="true"></i>
+            </div>
+            <h3 class="benefit-title">Livraison</h3>
+            <p class="benefit-text">Votre commande est préparée avec soin pour vous être remise dans les meilleures conditions.</p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon">
+              <i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i>
+            </div>
+            <h3 class="benefit-title">Paiement en espèces</h3>
+            <p class="benefit-text">Réglez votre commande en espèces, simplement et en toute tranquillité.</p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon">
+              <i class="fa-solid fa-headset" aria-hidden="true"></i>
+            </div>
+            <h3 class="benefit-title">Service client</h3>
+            <p class="benefit-text">Une équipe disponible pour vous répondre et vous accompagner avant et après votre commande.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space" aria-labelledby="titre-newsletter">
+      <div class="container-site">
+        <div class="newsletter-box">
+          <div class="section-head">
+            <p class="section-kicker"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Newsletter</p>
+            <h2 class="section-title" id="titre-newsletter">Reçois nos offres</h2>
+            <p class="section-subtitle">Inscris-toi pour recevoir les nouveautés et les offres ELSHVStore.</p>
+          </div>
+
+          <form class="newsletter-form" id="newsletter-form" action="#" method="post" data-newsletter-form>
+            <label class="sr-only" for="newsletter-email">Adresse e-mail</label>
+            <input class="form-control-site" type="email" id="newsletter-email" name="email" placeholder="Votre adresse e-mail" autocomplete="email" required>
+            <button class="btn-main" type="submit">S'inscrire</button>
+          </form>
+          <p class="newsletter-note" data-newsletter-note aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-site">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="ELSHVStore accueil">
+            <span class="brand-main">ELSHV</span><span class="brand-store">Store</span>
+          </a>
+          <p class="footer-text">ELSHVStore, la boutique mode urbaine en Côte d'Ivoire. Des pièces fortes pour affirmer ton style.</p>
+          <div class="social-links" aria-label="Réseaux sociaux">
+            <a href="https://wa.me/225584210666" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Liens rapides</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="boutique.html">Boutique</a></li>
+            <li><a href="panier.html">Panier</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Catégories</h3>
+          <ul class="footer-links">
+            <li><a href="boutique.html?categorie=homme">Homme</a></li>
+            <li><a href="boutique.html?categorie=femme">Femme</a></li>
+            <li><a href="boutique.html?categorie=enfants">Enfants</a></li>
+            <li><a href="boutique.html?categorie=accessoires">Accessoires</a></li>
+            <li><a href="boutique.html?categorie=chaussures">Chaussures</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Contact</h3>
+          <ul class="footer-contact">
+            <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+225584210666">Appeler</a></li>
+            <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:contact@elshvstore.ci">contact@elshvstore.ci</a></li>
+            <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Abidjan, Côte d'Ivoire</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 ELSHVStore. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal fade modal-brand" id="sizeModal" tabindex="-1" aria-labelledby="sizeModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-6" id="sizeModalLabel">Choisir une taille</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+        </div>
+        <div class="modal-body">
+          <p class="modal-product-name" id="sizeModalProduct"></p>
+          <div class="size-options" id="sizeModalOptions"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script type="module" src="assets/js/home.js"></script>
+</body>
+</html>
+

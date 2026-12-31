@@ -1,0 +1,5 @@
+believe-master/
+.DS_Store
+Thumbs.db
+*.tmp
+_tmp_*.py

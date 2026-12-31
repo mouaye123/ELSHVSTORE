@@ -1,0 +1,206 @@
+[
+  {
+    "id": "p01",
+    "name": "T-shirt essentiel col rond",
+    "category": "homme",
+    "price": 7500,
+    "oldPrice": null,
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["Noir", "Blanc"],
+    "images": [
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "isNew": true,
+    "isBestSeller": false,
+    "isPromo": false,
+    "description": "T-shirt coupe droite, confortable au quotidien. Facile à porter avec un jean ou un pantalon cargo."
+  },
+  {
+    "id": "p02",
+    "name": "Robe midi élégante",
+    "category": "femme",
+    "price": 18500,
+    "oldPrice": 23000,
+    "sizes": ["S", "M", "L"],
+    "colors": ["Noir", "Rouge"],
+    "images": [
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=900&q=80"
+    ],
+    "isNew": true,
+    "isBestSeller": true,
+    "isPromo": true,
+    "description": "Robe midi à la silhouette soignée, idéale pour les sorties comme pour les occasions habillées."
+  },
+  {
+    "id": "p03",
+    "name": "Jean droit urbain",
+    "category": "homme",
+    "price": 15000,
+    "oldPrice": null,
+    "sizes": ["30", "32", "34", "36"],
+    "colors": ["Bleu", "Noir"],
+    "images": [
+      "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1514311548104-ae305aac4688?auto=format&fit=crop&w=900&q=80"
+    ],
+    "isNew": false,
+    "isBestSeller": true,
+    "isPromo": false,
+    "description": "Jean droit avec une coupe nette, pensé pour un style urbain au quotidien."
+  },
+  {
+    "id": "p04",
+    "name": "Ensemble sweat enfant",
+    "category": "enfants",
+    "price": 12000,
+    "oldPrice": 14500,
+    "sizes": ["4A", "6A", "8A", "10A"],
+    "colors": ["Gris", "Noir"],
+    "images": [
+      "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1503919545889-aef636e10ad4?auto=format&fit=crop&w=900&q=80"
+    ],
+    "isNew": true,
+    "isBestSeller": false,
+    "isPromo": true,
+    "description": "Ensemble confortable pour enfant, facile à enfiler et adapté aux journées actives."
+  },
+  {
+    "id": "p05",
+    "name": "Sneakers blanches",
+    "category": "chaussures",
+    "price": 22000,
+    "oldPrice": null,
+    "sizes": ["39", "40", "41", "42", "43", "44"],
+    "colors": ["Blanc"],
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=900&q=80"
+    ],
+    "isNew": false,
+    "isBestSeller": true,
+    "isPromo": false,
+    "description": "Sneakers basses au look épuré, faciles à associer avec une tenue décontractée."
+  },
+  {
+    "id": "p06",
+    "name": "Chemise oversize femme",
+    "category": "femme",
+    "price": 13500,
+    "oldPrice": null,
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["Blanc", "Beige"],
+    "images": [
+      "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80"
+    ],
+    "isNew": true,
+    "isBestSeller": false,
+    "isPromo": false,
+    "description": "Chemise oversize à la coupe ample, pour un style détendu et soigné."
+  },
+  {
+    "id": "p07",
+    "name": "Lunettes de soleil rétro",
+    "category": "accessoires",
+    "price": 6500,
+    "oldPrice": 8500,
+    "sizes": ["Taille unique"],
+    "colors": ["Noir", "Écaille"],
+    "images": [
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=900&q=80"
+    ],
+    "isNew": false,
+    "isBestSeller": true,
+    "isPromo": true,
+    "description": "Lunettes de soleil au style rétro, une finition simple pour compléter la tenue."
+  },
+  {
+    "id": "p08",
+    "name": "Veste légère homme",
+    "category": "homme",
+    "price": 25000,
+    "oldPrice": null,
+    "sizes": ["M", "L", "XL"],
+    "colors": ["Noir", "Kaki"],
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=80"
+    ],
+    "isNew": false,
+    "isBestSeller": false,
+    "isPromo": false,
+    "description": "Veste légère à la coupe structurée, adaptée aux soirées et aux sorties en ville."
+  },
+  {
+    "id": "p09",
+    "name": "Sac bandoulière",
+    "category": "accessoires",
+    "price": 11000,
+    "oldPrice": null,
+    "sizes": ["Taille unique"],
+    "colors": ["Noir", "Marron"],
+    "images": [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80"
+    ],
+    "isNew": true,
+    "isBestSeller": false,
+    "isPromo": false,
+    "description": "Sac bandoulière compact, pratique pour garder l’essentiel à portée de main."
+  },
+  {
+    "id": "p10",
+    "name": "Robe enfant fleurie",
+    "category": "enfants",
+    "price": 9500,
+    "oldPrice": null,
+    "sizes": ["4A", "6A", "8A", "10A"],
+    "colors": ["Rouge", "Blanc"],
+    "images": [
+      "https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?auto=format&fit=crop&w=900&q=80"
+    ],
+    "isNew": false,
+    "isBestSeller": true,
+    "isPromo": false,
+    "description": "Robe légère et colorée, pensée pour le confort des plus jeunes."
+  },
+  {
+    "id": "p11",
+    "name": "Sandales minimalistes",
+    "category": "chaussures",
+    "price": 9000,
+    "oldPrice": 11000,
+    "sizes": ["37", "38", "39", "40", "41"],
+    "colors": ["Noir", "Beige"],
+    "images": [
+      "https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1562273138-f46be4ebdf33?auto=format&fit=crop&w=900&q=80"
+    ],
+    "isNew": false,
+    "isBestSeller": false,
+    "isPromo": true,
+    "description": "Sandales simples et légères, faciles à porter au quotidien."
+  },
+  {
+    "id": "p12",
+    "name": "Hoodie signature",
+    "category": "homme",
+    "price": 20000,
+    "oldPrice": null,
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["Noir", "Gris"],
+    "images": [
+      "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1578768079052-aa76e52ff62e?auto=format&fit=crop&w=900&q=80"
+    ],
+    "isNew": true,
+    "isBestSeller": true,
+    "isPromo": false,
+    "description": "Hoodie coupe droite avec finition propre, une pièce forte du vestiaire urbain."
+  }
+]
